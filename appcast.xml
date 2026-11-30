@@ -6,6 +6,15 @@
     <description>Conduit for macOS</description>
     <language>en</language>
     <item>
+      <title>Conduit 0.15.0</title>
+      <pubDate>Mon, 30 Nov 2026 22:52:57 GMT</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;New&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Search the Files tab by file name or by contents, with matching lines listed under each file&lt;/li&gt;&lt;li&gt;**Show all screens** lays every screen of a design out on one canvas&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Improved&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Opening a pull request from a folder&amp;#x27;s Reviews tab opens its full page, as it does in a workspace&lt;/li&gt;&lt;li&gt;A phone worktree&amp;#x27;s app bar names its folder and project&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Fixed&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;A question that timed out no longer shows as waiting, or keeps the &amp;quot;Claude needs you&amp;quot; pill up&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/noitscassie/conduit-releases/releases/download/v0.15.0/Conduit-0.15.0.zip" sparkle:edSignature="c1KpM9tO4svUK5AuZt8Q2Gsq66E2CRagi2sKdAvlQEjoCOBFuVA9cxKhB7enWNQKoboLoBF6C4l4GAaARMMdCA==" length="44165541" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Conduit 0.14.0</title>
       <pubDate>Sun, 29 Nov 2026 13:52:42 GMT</pubDate>
       <sparkle:version>25</sparkle:version>
