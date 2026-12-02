@@ -6,6 +6,15 @@
     <description>Conduit for macOS</description>
     <language>en</language>
     <item>
+      <title>Conduit 0.16.0</title>
+      <pubDate>Wed, 02 Dec 2026 13:32:54 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;New&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Codex chats can trust a repo and its hooks in-app: a banner says what Codex would skip, and **Review** trusts what you tick&lt;/li&gt;&lt;li&gt;Filter changed files by path, VS Code style: comma-separated globs, `!` to exclude, in the Git panel, a pull request&amp;#x27;s Files changed and the Files tab&amp;#x27;s search&lt;/li&gt;&lt;li&gt;Save images to your phone from the lightbox, an image file, a full-screen diagram or a design&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Improved&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;The Git panel&amp;#x27;s Uncommitted row totals the lines added and removed&lt;/li&gt;&lt;li&gt;Folders can be removed from the desktop sidebar and from project tiles&lt;/li&gt;&lt;li&gt;GitHub comments can be selected and copied&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/noitscassie/conduit-releases/releases/download/v0.16.0/Conduit-0.16.0.zip" sparkle:edSignature="FxHpXnRv3gByIXdPGs3Fd2YB0MjmvjD1MNcVHuzpmLrreYi/UNYOiEVLNXUy6qhlHCkfbz672CVpY/hEEooqBQ==" length="44243824" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Conduit 0.15.1</title>
       <pubDate>Tue, 01 Dec 2026 22:42:51 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
