@@ -6,6 +6,15 @@
     <description>Conduit for macOS</description>
     <language>en</language>
     <item>
+      <title>Conduit 0.22.0</title>
+      <pubDate>Tue, 29 Dec 2026 09:41:11 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.22.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;New&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;A message sent while Claude is working goes straight into the run, without waiting for it to finish or stopping it&lt;/li&gt;&lt;li&gt;Background agents keep working after Claude&amp;#x27;s reply, instead of being stopped ten minutes later&lt;/li&gt;&lt;li&gt;Right-click a pull request anywhere to copy its link&lt;/li&gt;&lt;li&gt;A background agent&amp;#x27;s output, and Codex and Conduit Agent transcript files, open as a readable transcript&lt;/li&gt;&lt;li&gt;⇧⌥→ / ⇧⌥← step through a branch&amp;#x27;s commits in the Git panel and diffs&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Improved&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Much lower CPU use: hidden panes and tabs stop polling, failed checks back off, and skills are only read once you type /&lt;/li&gt;&lt;li&gt;The inspector runs the full height of the window, with a single seam beside the chat&lt;/li&gt;&lt;li&gt;A project&amp;#x27;s notes scroll smoothly, and its Activity feed only recomputes when something in it changes&lt;/li&gt;&lt;li&gt;A merged branch, and a merge commit, show their own changes in the Git panel&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Fixed&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;A new workspace&amp;#x27;s first message is sent even if you switch to another app or workspace before it&amp;#x27;s ready&lt;/li&gt;&lt;li&gt;Conduit no longer leaves blocked commands behind, which could use up the Mac&amp;#x27;s processes over a day&lt;/li&gt;&lt;li&gt;A commit&amp;#x27;s message shows once at the top of a PR&amp;#x27;s narrowed diff, not above every file&lt;/li&gt;&lt;li&gt;The New workspace header follows the folder picked in the form&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/noitscassie/conduit-releases/releases/download/v0.22.0/Conduit-0.22.0.zip" sparkle:edSignature="17dhIbOsIy9MObHsoOiIMAWns16qzakUGZ4hu2yixvsS7ptlbRSECHZ057pvutrysKDVDxIkFK62S+4JH4E7Dw==" length="44776577" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Conduit 0.21.0</title>
       <pubDate>Fri, 11 Dec 2026 08:52:00 GMT</pubDate>
       <sparkle:version>34</sparkle:version>
