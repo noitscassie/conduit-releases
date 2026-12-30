@@ -6,6 +6,15 @@
     <description>Conduit for macOS</description>
     <language>en</language>
     <item>
+      <title>Conduit 0.22.4</title>
+      <pubDate>Wed, 30 Dec 2026 08:41:09 GMT</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.22.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;Fixed&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Conduit no longer leaves processes following script output, terminals or language servers running after it quits, crashes or loses its connection&lt;/li&gt;&lt;li&gt;Dev servers, scripts and terminals no longer start a new `ssh-agent` each time on Macs whose shell starts one when it finds none; they use macOS&amp;#x27;s own, so `git` over SSH works in them too&lt;/li&gt;&lt;li&gt;A comment note&amp;#x27;s dialog opens centred on the window&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/noitscassie/conduit-releases/releases/download/v0.22.4/Conduit-0.22.4.zip" sparkle:edSignature="0zBA7oYzR9rxxuTMrokQCVMgS6s3LXxo5VA4xOiBKnU74X4EtEkGzgWHgOR+RxatK0sQAajdUFm8KhC9KTGiCQ==" length="44756551" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Conduit 0.22.0</title>
       <pubDate>Tue, 29 Dec 2026 09:41:11 GMT</pubDate>
       <sparkle:version>35</sparkle:version>
