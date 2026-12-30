@@ -6,6 +6,15 @@
     <description>Conduit for macOS</description>
     <language>en</language>
     <item>
+      <title>Conduit 0.23.0</title>
+      <pubDate>Wed, 30 Dec 2026 22:34:33 GMT</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;h3&gt;New&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;The home page (⇧⌘H) shows when Claude Code or Codex is out of date, with a button to update it&lt;/li&gt;&lt;li&gt;Typing `--&amp;gt;` in a message makes an arrow, `--` between words an em dash and `...` an ellipsis; Backspace straight after puts back what you typed&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Improved&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Trackpad scrolling moves evenly, without the occasional lurch&lt;/li&gt;&lt;li&gt;Help › Record Scroll Diagnostics lists the frames that started late, and what the app was doing just before&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;Fixed&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;⌘↩ and ⇧⌘↩ send a comment from the file, diff or pull request it was written on, even with no message typed&lt;/li&gt;&lt;li&gt;Ask Claude in a comment note sends it at once, rather than only adding it to the composer&lt;/li&gt;&lt;li&gt;⌘↩ no longer approves a waiting permission request when a comment or file is attached&lt;/li&gt;&lt;li&gt;Stuck processes left by an earlier run that was force-quit are cleared at launch&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/noitscassie/conduit-releases/releases/download/v0.23.0/Conduit-0.23.0.zip" sparkle:edSignature="VTt6hw+BULJYkDTm0JCbuKedSsIqkWmHPTGOdJcs4ueah8FvAjLzojSRYB5PyjYTQRhBn13U8xFzYgp0Ggn6Bw==" length="44662918" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Conduit 0.22.4</title>
       <pubDate>Wed, 30 Dec 2026 08:41:09 GMT</pubDate>
       <sparkle:version>39</sparkle:version>
